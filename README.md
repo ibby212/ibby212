@@ -60,9 +60,9 @@ A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addre
 
 ## Certifications
 
-- TryHackMe **SOC Level 1**
 - Fortinet **NSE 1**
 - CNIL **L'atelier RGPD**
+- Forage job simulations (2026): **Tata** Cybersecurity Analyst · **Mastercard** Cybersecurity · **Deloitte** Cyber
 
 ---
 
