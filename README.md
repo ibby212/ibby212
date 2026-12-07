@@ -1,10 +1,10 @@
 # Ibaad Shams
 
-### Blue team · SOC & detection engineering · Computer Science student at EPITA Paris
+### Cybersecurity · Computer Science student at EPITA Paris
 
-BSc Computer Science student at **EPITA** (2024–2027), working on the defensive side of security: monitoring, detection rules and incident triage. Most of what's here is labs I built, attacked, and then wrote the detection rules for.
+Final-year Computer Science student at **EPITA** (graduating 2027). I build security labs end to end: attack them, detect the attack, handle the incident, and assess the risk. My work covers SOC monitoring with Splunk, network intrusion detection, phishing analysis, identity and access management, and ISO 27001 / EBIOS RM risk assessment.
 
-**Looking for a 6-month SOC / detection engineering internship (stage de fin d'études) starting February or March 2027, in Paris.**
+**Looking for a 6-month cybersecurity internship (stage de fin d'études) in Paris from February or March 2027: SOC, incident response, GRC or security engineering.**
 
 ---
 
