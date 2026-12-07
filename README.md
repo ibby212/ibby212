@@ -10,20 +10,30 @@ BSc Computer Science student at **EPITA** (2024–2027), working on the defensiv
 
 ## Projects
 
-### [Network Attack & Detection Lab: OPNsense + Suricata IDS](https://github.com/ibby212/suricata-opnsense-detection-lab)
-A two-person attack/detection lab inside a four-student group, where I ran the **defender** side. I hosted OPNsense, a vulnerable DVWA target and the **Suricata** sensor while a teammate launched live web attacks across a Tailscale link. I wrote **five custom Suricata rules** (SIDs 9000010–9000040) for command injection, web shell, local file inclusion, DNS tunnelling and raw-TCP shell output, mapped to **MITRE ATT&CK** so they match the result of an attack rather than one payload, then measured their false positives against normal browsing and tuned them to zero while the real attack still fired. For the capstone I rebuilt the incident timeline from Suricata's `eve.json`: command injection → web shell → bind shell → DNS exfiltration, each stage with its SID and timestamp. Two things worth noting: a reverse shell blocked on port 4444 still left over HTTPS on 443, and DNS tunnelling was caught even though the queries never leave the resolver.
+### [Cloud SIEM Detection Lab: Splunk on AWS](https://github.com/ibby212/cloud-splunk-detection-lab)
+A small SOC on AWS: Windows and Linux servers send Sysmon and auth logs to a **Splunk** SIEM through the Universal Forwarder. I wrote **three SPL detections** (encoded PowerShell, SSH brute force, shell spawned by WMI), tested them against **Atomic Red Team** and hydra with a Python scoring script (6 of 6 attacks caught, no false positives), and wrote a Tier-1 runbook for each.
 
-`Suricata` `OPNsense` `DVWA` `Network IDS` `MITRE ATT&CK` `Detection engineering`
+`Splunk` `SPL` `Sysmon` `AWS` `Atomic Red Team` `Python` `MITRE ATT&CK`
+
+### [Network Attack & Detection Lab: OPNsense + Suricata IDS](https://github.com/ibby212/suricata-opnsense-detection-lab)
+The defender side of a two-person lab: I ran OPNsense, a vulnerable DVWA target and the **Suricata** sensor while a teammate attacked it live. I wrote **five custom rules** for command injection, web shell, file inclusion, bind shell and DNS tunnelling, mapped them to **MITRE ATT&CK**, tuned false positives to zero, and rebuilt the full attack timeline from `eve.json`.
+
+`Suricata` `OPNsense` `Network IDS` `Detection rules` `MITRE ATT&CK`
+
+### [Phishing Triage Lab](https://github.com/ibby212/phishing-triage-lab)
+SOC-style triage of **four real phishing emails** (three malicious, one false positive): SPF, DKIM and DMARC header analysis, link and attachment analysis, sandbox detonation in **ANY.RUN**, and IOC enrichment with VirusTotal, URLhaus and AbuseIPDB. Each case ends with an incident report in **English and French** with containment steps for management.
+
+`Email security` `ANY.RUN` `IOC enrichment` `Threat intelligence` `Incident reporting`
+
+### [Risk Assessment: ISO 27001 + EBIOS RM](https://github.com/ibby212/iso27001-ebios-risk-assessment)
+A risk analysis for a fictional 15-person accounting firm whose IT is modelled on my labs. I ran the five **EBIOS RM** workshops, scored 6 risk scenarios before and after treatment, and wrote an **ISO 27001:2022 Statement of Applicability** covering all 93 Annex A controls, each linked to evidence from my other projects.
+
+`ISO 27001` `EBIOS RM` `Risk assessment` `GRC` `Compliance`
 
 ### [IAM Labs: Keycloak, midPoint, LDAP, Entra ID](https://github.com/ibby212/iam-keycloak-midpoint-labs)
-Seven identity and access management labs: MFA and brute-force lockout, HR-driven joiner/mover/leaver provisioning, Segregation of Duties, access certification, OIDC SSO and federation with Google and Microsoft Entra ID. Each lab ends with an **attacker view / defender view** mapped to MITRE ATT&CK and the signals a SOC should alert on.
+Seven identity and access management labs: MFA and brute-force lockout, HR-driven joiner/mover/leaver provisioning, Segregation of Duties, access certification, and OIDC single sign-on with Google and **Microsoft Entra ID**. Each lab ends with an **attacker view / defender view** mapped to MITRE ATT&CK and the signals a SOC should alert on.
 
-`Keycloak` `midPoint` `OpenLDAP` `OIDC` `Entra ID` `MITRE ATT&CK` `Docker`
-
-### [OSPF, BGP & NAT Network Lab](https://github.com/ibby212/ospf-bgp-nat-network-lab)
-A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addressing, multi-area OSPF, eBGP peering, PPP with CHAP, ACLs, static NAT and PAT, plus DNS and mail servers. I then reviewed it as if I were responsible for it, and documented **5 security and design findings** with the fix for each: private IP leaked in public DNS, NAT exposing every port, no management-plane hardening.
-
-`Cisco IOS` `OSPF` `BGP` `NAT` `ACLs` `Packet Tracer` `Network security`
+`Keycloak` `midPoint` `OpenLDAP` `OIDC` `Entra ID` `MITRE ATT&CK`
 
 ---
 
@@ -34,11 +44,12 @@ A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addre
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![Suricata](https://img.shields.io/badge/Suricata-EF6C00?style=flat)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat&logo=keycloak&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
-**Security domains:** `SOC / alert triage` `SIEM` `Network IDS` `Detection rules` `Identity & Access Management` `Routing & network security` `MITRE ATT&CK`
+**Security domains:** `SOC / alert triage` `SIEM` `Network IDS` `Detection rules` `Phishing analysis` `Identity & Access Management` `ISO 27001 / EBIOS RM` `MITRE ATT&CK`
 
 ---
 
@@ -54,4 +65,4 @@ A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addre
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibaad-shams/)
 
-🇬🇧 English (C1) · 🇫🇷 French (B1) · 🇮🇳 Hindi (Native) · Urdu (Native)
+🇬🇧 English (C1) · 🇫🇷 French (B2) · 🇮🇳 Hindi (Native) · Urdu (Native)
