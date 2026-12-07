@@ -35,6 +35,11 @@ Seven identity and access management labs: MFA and brute-force lockout, HR-drive
 
 `Keycloak` `midPoint` `OpenLDAP` `OIDC` `Entra ID` `MITRE ATT&CK`
 
+### [OSPF, BGP & NAT Network Lab](https://github.com/ibby212/ospf-bgp-nat-network-lab)
+A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addressing, multi-area OSPF, eBGP peering, PPP with CHAP, ACLs, and static NAT and PAT. I then reviewed it as if I were responsible for it, and documented **5 security and design findings** with a fix for each, such as a private IP leaked in public DNS.
+
+`Cisco IOS` `OSPF` `BGP` `NAT` `ACLs` `Network security`
+
 ---
 
 ## Tools & skills
@@ -49,7 +54,7 @@ Seven identity and access management labs: MFA and brute-force lockout, HR-drive
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat&logo=keycloak&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
-**Security domains:** `SOC / alert triage` `SIEM` `Network IDS` `Detection rules` `Phishing analysis` `Identity & Access Management` `ISO 27001 / EBIOS RM` `MITRE ATT&CK`
+**Security domains:** `SOC / alert triage` `SIEM` `Network IDS` `Detection rules` `Phishing analysis` `Identity & Access Management` `ISO 27001 / EBIOS RM` `Routing & network security` `MITRE ATT&CK`
 
 ---
 
