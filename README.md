@@ -60,8 +60,9 @@ A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addre
 
 ## Certifications
 
-- Fortinet **NSE 1**
-- CNIL **L'atelier RGPD**
+- Fortinet **NSE 1 Certified in Cybersecurity** (December 2026)
+- Fortinet **NSE 2 Certified in Cybersecurity** (December 2026)
+- CNIL **L'atelier RGPD**: all 6 modules passed (2026)
 - Forage job simulations (2026): **Tata** Cybersecurity Analyst · **Mastercard** Cybersecurity · **Deloitte** Cyber
 
 ---
