@@ -1,10 +1,13 @@
 # Ibaad Shams
 
-### Cybersecurity · Computer Science student at EPITA Paris
+### Networks & Cybersecurity · Computer Science student at EPITA Paris
 
-Final-year Computer Science student at **EPITA** (graduating 2027). I build security labs end to end: attack them, detect the attack, handle the incident, and assess the risk. My work covers SOC monitoring with Splunk, network intrusion detection, phishing analysis, identity and access management, and ISO 27001 / EBIOS RM risk assessment.
+Final-year Computer Science student at **EPITA** (graduating 2027), working across networks and security.
 
-**Looking for a 6-month cybersecurity internship (stage de fin d'études) in Paris from February or March 2027: SOC, incident response, GRC or security engineering.**
+- **Networks:** I built a two-AS Cisco IOS network by hand (VLSM, multi-area OSPF, eBGP, PPP/CHAP, ACLs, static NAT and PAT) and reviewed its design and security afterwards. In my home lab I run an **OPNsense** firewall with a **Suricata** IDS, and routed a remote teammate in through a Tailscale subnet router so all of their traffic crosses the IDS.
+- **Security:** I build labs end to end: attack them, detect the attack, handle the incident, and assess the risk. That covers a Splunk SIEM on AWS, network intrusion detection, phishing analysis, identity and access management, and ISO 27001 / EBIOS RM risk assessment.
+
+**Looking for a 6-month internship (stage de fin d'études) in Paris from February or March 2027: network engineering, network/systems administration, network security, SOC or GRC.**
 
 ---
 
