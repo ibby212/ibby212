@@ -1,13 +1,14 @@
 # Ibaad Shams
 
-### Networks & Cybersecurity · Computer Science student at EPITA Paris
+### Software, Automation & Security · Computer Science student at EPITA Paris
 
-Final-year Computer Science student at **EPITA** (graduating 2027), working across networks and security.
+Final-year Computer Science student at **EPITA** (graduating 2027). I build internal tools, automate manual work, and set up security foundations from day one.
 
-- **Networks:** I built a two-AS Cisco IOS network by hand (VLSM, multi-area OSPF, eBGP, PPP/CHAP, ACLs, static NAT and PAT) and reviewed its design and security afterwards. In my detection lab I run an **OPNsense** firewall with a **Suricata** IDS, and routed a remote teammate in through a Tailscale subnet router so all of their traffic crosses the IDS.
-- **Security:** I build labs end to end: attack them, detect the attack, handle the incident, and assess the risk. That covers a Splunk SIEM on AWS, network intrusion detection, phishing analysis, identity and access management, and ISO 27001 / EBIOS RM risk assessment.
+- **Building:** At Lokaplus I built a prototype CRM and inventory tool in Python, Django and JavaScript, reworking it every week with the founder. In my labs I wrote a Python script that scores my own Splunk detections through its REST API, and configured HR-driven account provisioning with midPoint.
+- **Infrastructure & security:** I build labs end to end: deploy the stack, run the attacks, write the detections, document the risk. That covers a Splunk SIEM on AWS, an OPNsense firewall with Suricata IDS reached over Tailscale, a hand-configured Cisco network (OSPF, BGP, NAT), identity (Keycloak, midPoint, OIDC, Entra ID), and an ISO 27001 / EBIOS RM risk assessment.
+- **Communication:** I document everything twice: runbooks for engineers and plain-language summaries for decision-makers, in English and French.
 
-**Looking for a 6-month internship (stage de fin d'études) in Paris from February or March 2027: network engineering, network/systems administration, network security, SOC or GRC.**
+**Looking for a 6-month internship (stage de fin d'études) in Paris from February or March 2027: internal tools, automation, customer deployments, security or network engineering.**
 
 ---
 
@@ -57,7 +58,11 @@ A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addre
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat&logo=keycloak&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
-**Security domains:** `SOC / alert triage` `SIEM` `Network IDS` `Detection rules` `Phishing analysis` `Identity & Access Management` `ISO 27001 / EBIOS RM` `Routing & network security` `MITRE ATT&CK`
+**Languages & web:** `Python` `SQL` `JavaScript` `Django` `Bash`
+
+**Cloud, identity & infrastructure:** `AWS` `Linux` `Docker` `Keycloak` `midPoint` `OpenLDAP` `Microsoft Entra ID` `OIDC / SSO` `Tailscale` `Cisco IOS`
+
+**Security & compliance:** `Splunk (SPL, REST API)` `Suricata IDS` `OPNsense` `MITRE ATT&CK` `ISO 27001` `EBIOS RM` `GDPR`
 
 ---
 
@@ -74,4 +79,4 @@ A two-autonomous-system network built by hand in Cisco Packet Tracer: VLSM addre
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibaad-shams/)
 
-🇬🇧 English (C1) · 🇫🇷 French (B2) · 🇮🇳 Hindi (Native) · Urdu (Native)
+🇬🇧 English (Fluent, IELTS 8/9) · 🇫🇷 French (B2) · 🇮🇳 Hindi (Native) · Urdu (Native)
